@@ -1,4 +1,4 @@
-Hackathon Project Wiki Wiki Board:
+Hackathon Project Wiki
 
 # App Name Ideas:
 
@@ -15,4 +15,8 @@ Hackathon Project Wiki Wiki Board:
 - Seer
 - Sage
 - Sibyl
+- Cryptosis
+- SAFU (in the crypto sphere, SAFU means safe)
+- WAGMI (we're all going to make it)
+
 
